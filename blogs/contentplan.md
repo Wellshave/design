@@ -12,7 +12,7 @@ de lijst "Bestaat al" onderaan en de blog zelf.
 Status: `concept` = staat in Shopify, niet gepubliceerd. `live` = gepubliceerd. `gepland` = nog
 te schrijven.
 
-## Week 48 (23 nov 2026), concept
+## Week 48 (23 nov 2026), live
 
 | Artikel | Handle | Hoofdkeyword | Product |
 |---|---|---|---|
@@ -21,14 +21,14 @@ te schrijven.
 | Ingegroeide haren in baard en hals | `ingegroeide-haren-baard-hals` | ingegroeide haren baard | Dial Master, Men Shaper Supreme |
 | OneBlade of bodygroomer (vergelijking) | `oneblade-of-bodygroomer` | oneblade | Groom Guard PRO, Edge Blade |
 
-## Week 49 (30 nov), gepland
+## Week 49 (30 nov), concept
 
 | Onderwerp | Hoofdkeyword | Zoekvarianten uit autocomplete | Product |
 |---|---|---|---|
-| Jeuk na scheren: oorzaak en wat helpt | jeuk na scheren | schaamstreek, intieme zone, kruis, hoe lang, crème | Groom Guard PRO |
-| Ballen scheren zonder wondjes of jeuk | ballen scheren | zonder wondjes, zonder jeuk, beste apparaat, onder de douche, voor of na douchen | Groom Guard PRO |
-| Baard jeukt: beginnende en groeiende baard | baard jeukt | beginnende baard, korte baard, enorm, oplossing | Dial Master |
-| Scheermes of scheerapparaat: wat is beter? (vergelijking) | scheermes of scheerapparaat | wat is beter, scheermes vs scheerapparaat | Sentinel PRO, Blade Guard |
+| Jeuk na scheren: oorzaak en wat helpt (`jeuk-na-scheren`) | jeuk na scheren | schaamstreek, intieme zone, kruis, hoe lang, crème | Groom Guard PRO |
+| Ballen scheren zonder wondjes of jeuk (`ballen-scheren`) | ballen scheren | zonder wondjes, zonder jeuk, beste apparaat, onder de douche, voor of na douchen | Groom Guard PRO |
+| Baard jeukt: beginnende en groeiende baard (`baard-jeukt`) | baard jeukt | beginnende baard, korte baard, enorm, oplossing | Dial Master |
+| Scheermes of scheerapparaat: wat is beter? (vergelijking, `scheermes-of-scheerapparaat`) | scheermes of scheerapparaat | wat is beter, scheermes vs scheerapparaat | Sentinel PRO, Blade Guard |
 
 ## Week 50 (7 dec)
 
@@ -36,15 +36,15 @@ te schrijven.
 |---|---|---|---|
 | Scheerirritatie: wat te doen als het niet weggaat | scheerirritatie | wat te doen, gaat niet weg, kin, oksel, hoe ziet het eruit | Sentinel PRO |
 | Borsthaar scheren of trimmen? | borsthaar scheren | of trimmen, of niet, zonder jeuk, zonder bultjes | Flex Guard |
-| Neushaar knippen of uittrekken? | neushaar knippen | of uittrekken, verwijderen, trimmen of niet, mag je uittrekken | Neustrimmer 3in1 Platinum |
+| Baardschilfers: oorzaak en oplossing | baardschilfers | baard schilfers voorkomen | Dial Master |
 | Foil of rotary scheerapparaat (vergelijking) | foil of rotary | gevoelige huid, hals, hoofd | Blade Baron, Sentinel PRO |
 
 ## Week 51 (14 dec), kerstweek
 
 | Onderwerp | Hoofdkeyword | Zoekvarianten | Product |
 |---|---|---|---|
-| Cadeau voor mannen: grooming die hij echt gebruikt | cadeau man | (seizoen, autocomplete apart ophalen) | Barber Pack, Shave Package Ultimate |
-| Hoofd kaal scheren: de beste manier | hoofd kaal scheren | beste manier, hoe vaak, apparaat, tondeuse | Head Shaver Deluxe |
+| Scheerapparaat schoonmaken en onderhouden | scheerapparaat schoonmaken | scheerkop vervangen, hoe vaak | Sentinel PRO, scheerkoppen |
+| Tondeuse kopen: waar let je op | tondeuse kopen | kapperskwaliteit, tondeuse en trimmer | Tondeuse Pro, Sharpline |
 | Oorhaar verwijderen | oorhaar verwijderen | hoe, groeit snel, beste trimmer | Neustrimmer Ultimate |
 | Manscaped of Wellshave (vergelijking) | manscaped | manscaped vs philips, vs oneblade, nederland, reviews | Groom Guard PRO |
 
@@ -103,4 +103,7 @@ OneBlade of scheerapparaat, rug scheren of waxen.
 - hoe-trim-je-baard-halslijn
 - beste-scheerapparaat-2026-keuzegids
 - hoe-voorkom-je-ingegroeide-haren
+- scheerbultjes-wat-te-doen, baard-groeit-snel, ingegroeide-haren-baard-hals, oneblade-of-bodygroomer (week 48)
+- jeuk-na-scheren, ballen-scheren, baard-jeukt, scheermes-of-scheerapparaat (week 49, concept)
+- hoofd-kaal-scheren, neushaar-verwijderen, kerstcadeau-man, kerstcadeau-vader (buiten deze werkwijze gepubliceerd; onderwerpen hoofd kaal scheren, neushaar en cadeau zijn daarmee bezet)
 - bodygroomer-faq-2026 (concept, leeg)
