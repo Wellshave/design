@@ -53,22 +53,33 @@ baardtrimmer, handbagage, Philips-bodygroomer, en stugge baard (gedekt door baar
 Let op: `scheermes-of-scheerapparaat` (concept) en `scheerapparaat-of-scheermes` (15 dec) zijn
 hetzelfde onderwerp; een van beide moet vervallen.
 
-## Week 51 (14 dec), kerstweek
+## Week 51 (14 dec), ingepland
 
-| Onderwerp | Hoofdkeyword | Zoekvarianten | Product |
-|---|---|---|---|
-| Manscaped of Wellshave (vergelijking) | manscaped | manscaped vs philips, vs oneblade, nederland, reviews | Groom Guard PRO |
+Doelweek 14 tot en met 20 december: zes artikelen. Dinsdag 15 december stonden er al vier
+(buiten deze werkwijze ingepland). Daar zit de vergelijking van deze week al bij
+(scheerapparaat-of-scheermes). Donderdag 17 december twee uit deze ronde. Manscaped of Wellshave
+is doorgeschoven: manscaped.com gaf een 403 en de specificaties bij winkels spraken elkaar tegen,
+dus er waren geen controleerbare feiten voor een eerlijke vergelijking.
+
+| Datum | Artikel | Handle | Hoofdkeyword | Product | Status |
+|---|---|---|---|---|---|
+| di 15 dec | Stoppelbaard trimmen | `stoppelbaard-trimmen` | stoppelbaard trimmen | | ingepland (extern) |
+| di 15 dec | Korte baardmodellen | `korte-baardmodellen` | korte baardmodellen | | ingepland (extern) |
+| di 15 dec | Oksels scheren als man | `oksels-scheren-man` | oksels scheren man | | ingepland (extern) |
+| di 15 dec | Scheerapparaat of scheermes (vergelijking) | `scheerapparaat-of-scheermes` | scheerapparaat of scheermes | | ingepland (extern) |
+| do 17 dec 07:00 | Lichaamshaar verwijderen als man: scheren, trimmen, waxen of laser? | `lichaamshaar-man-verwijderen` | lichaamshaar man verwijderen (scheren, trimmen, laseren, waxen, ontharingscrème) | Groom Guard PRO | ingepland 2026-12-17 |
+| do 17 dec 07:00 | Snor trimmen: hoeveel mm, welke lengte en hoe houd je hem strak? | `snor-trimmen` | snor trimmen (hoeveel mm, korter dan baard, met baardtrimmer, met kam, of knippen) | Dial Master, Detailtrimmer Sharpline | ingepland 2026-12-17 |
 
 ## Week 52 (21 dec)
 
 | Onderwerp | Hoofdkeyword | Zoekvarianten | Product |
 |---|---|---|---|
+| Manscaped of Wellshave (vergelijking, doorgeschoven uit week 51; alleen met feiten van de eigen productpagina van Manscaped) | manscaped | manscaped vs philips, vs oneblade, nederland, reviews | Groom Guard PRO |
 
 ## Week 1 (28 dec)
 
 | Onderwerp | Hoofdkeyword | Zoekvarianten | Product |
 |---|---|---|---|
-| Lichaamshaar man verwijderen: alle methodes vergeleken | lichaamshaar man verwijderen | scheren, waxen, ontharingscrème, laser | Groom Guard PRO, Flex Guard |
 | Scheeruitslag in je nek | scheeruitslag nek | hoe lang, voorkomen, crème | Dial Master |
 
 ## Week 2 (4 jan)
@@ -111,3 +122,4 @@ OneBlade of scheerapparaat, rug scheren of waxen.
 - tondeuse-kapperskwaliteit, fade-knippen-thuis, zelf-haar-knippen-man, tondeuse-onderhoud-olie (live sinds 1 dec)
 - ingepland of concept buiten deze werkwijze: stoppelbaard-trimmen, korte-baardmodellen, cadeau-man-50-euro, cadeau-voor-vriend, nek-zelf-scheren, baard-trimmen-voor-of-na-douchen, last-minute-kerstcadeau-man, beste-baardtrimmer-kiezen, droge-huid-na-scheren, tondeuse-0-mm, schaamhaar-scheren-man, kaal-hoofd-verzorgen, borsthaar-trimmen, beste-scheerapparaat-kaal-hoofd, oksels-scheren-man, kaal-hoofd-met-baard, wenkbrauwen-trimmen-man, scheerapparaat-of-scheermes, baardlijn-bepalen, oorhaar-verwijderen, folie-of-roterend-scheerapparaat, scheerapparaat-schoonmaken, scheerapparaat-handbagage, scheren-met-of-tegen-de-haarrichting, scheerkop-vervangen, scheren-met-safety-razor, philips-bodygroomer-of-wellshave, valentijnscadeau-man, welke-neustrimmer-kiezen, balzy-of-wellshave, brothers-in-style-of-wellshave, a-merk-of-direct-merk
 - baard-groeit-niet-overal, baardtrimmer-of-tondeuse (week 50, ingepland 10 dec)
+- lichaamshaar-man-verwijderen, snor-trimmen (week 51, ingepland 17 dec)
